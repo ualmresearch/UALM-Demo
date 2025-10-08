@@ -17,85 +17,280 @@
 ### Sample 1
 **Description:** Electronic music that has a constant melody throughout with accompanying instruments used to supplement the melody which can be heard in possibly a casual setting
 
-| Groundtruth | UALM-Gen | UALM |
-|-------------|----------|------|
-| <audio controls src="audio/naive_music_gt_1.wav"></audio> | <audio controls src="audio/naive_music_ualmgen_1.wav"></audio> | <audio controls src="audio/naive_music_ualm_1.wav"></audio> |
+<table>
+   <thead>
+      <tr>
+         <th style="text-align: center">Groundtruth</th>
+         <th style="text-align: center">UALM-Gen</th>
+         <th style="text-align: center">UALM</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_gt_1.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_ualmgen_1.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_ualm_1.wav" type="audio/wav"></audio></td>
+      </tr>
+   </tbody>
+</table>
 
-| ETTA | Stable Audio Open | MusicGen |
-|------|-------------------|----------|
-| <audio controls src="audio/naive_music_etta_1.wav"></audio> | <audio controls src="audio/naive_music_sao_1.wav"></audio> | <audio controls src="audio/naive_music_musicgen_1.wav"></audio> |
+<table>
+   <thead>
+      <tr>
+         <th style="text-align: center">ETTA</th>
+         <th style="text-align: center">Stable Audio Open</th>
+         <th style="text-align: center">MusicGen</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_etta_1.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_sao_1.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_musicgen_1.wav" type="audio/wav"></audio></td>
+      </tr>
+   </tbody>
+</table>
 
-| MAGNeT | AudioLDM | TangoFLUX |
-|--------|----------|-----------|
-| <audio controls src="audio/naive_music_magnet_1.wav"></audio> | <audio controls src="audio/naive_music_audioldm_1.wav"></audio> | <audio controls src="audio/naive_music_tangoflux_1.wav"></audio> |
+<table>
+   <thead>
+      <tr>
+         <th style="text-align: center">MAGNeT</th>
+         <th style="text-align: center">AudioLDM</th>
+         <th style="text-align: center">TangoFLUX</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_magnet_1.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_audioldm_1.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_tangoflux_1.wav" type="audio/wav"></audio></td>
+      </tr>
+   </tbody>
+</table>
 
 ---
 
 ### Sample 2
 **Description:** Delicate orchestral music with a magical Christmas feel
 
-| Groundtruth | UALM-Gen | UALM |
-|-------------|----------|------|
-| <audio controls src="audio/naive_music_gt_3.wav"></audio> | <audio controls src="audio/naive_music_ualmgen_3.wav"></audio> | <audio controls src="audio/naive_music_ualm_3.wav"></audio> |
+<table>
+   <thead>
+      <tr>
+         <th style="text-align: center">Groundtruth</th>
+         <th style="text-align: center">UALM-Gen</th>
+         <th style="text-align: center">UALM</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_gt_3.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_ualmgen_3.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_ualm_3.wav" type="audio/wav"></audio></td>
+      </tr>
+   </tbody>
+</table>
 
-| ETTA | Stable Audio Open | MusicGen |
-|------|-------------------|----------|
-| <audio controls src="audio/naive_music_etta_3.wav"></audio> | <audio controls src="audio/naive_music_sao_3.wav"></audio> | <audio controls src="audio/naive_music_musicgen_3.wav"></audio> |
+<table>
+   <thead>
+      <tr>
+         <th style="text-align: center">ETTA</th>
+         <th style="text-align: center">Stable Audio Open</th>
+         <th style="text-align: center">MusicGen</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_etta_3.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_sao_3.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_musicgen_3.wav" type="audio/wav"></audio></td>
+      </tr>
+   </tbody>
+</table>
 
-| MAGNeT | AudioLDM | TangoFLUX |
-|--------|----------|-----------|
-| <audio controls src="audio/naive_music_magnet_3.wav"></audio> | <audio controls src="audio/naive_music_audioldm_3.wav"></audio> | <audio controls src="audio/naive_music_tangoflux_3.wav"></audio> |
+<table>
+   <thead>
+      <tr>
+         <th style="text-align: center">MAGNeT</th>
+         <th style="text-align: center">AudioLDM</th>
+         <th style="text-align: center">TangoFLUX</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_magnet_3.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_audioldm_3.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_tangoflux_3.wav" type="audio/wav"></audio></td>
+      </tr>
+   </tbody>
+</table>
 
 ---
 
 ### Sample 3
 **Description:** Relaxing jazz music with soothing melody that contains brass instruments and various keyboards
 
-| Groundtruth | UALM-Gen | UALM |
-|-------------|----------|------|
-| <audio controls src="audio/naive_music_gt_7.wav"></audio> | <audio controls src="audio/naive_music_ualmgen_7.wav"></audio> | <audio controls src="audio/naive_music_ualm_7.wav"></audio> |
+<table>
+   <thead>
+      <tr>
+         <th style="text-align: center">Groundtruth</th>
+         <th style="text-align: center">UALM-Gen</th>
+         <th style="text-align: center">UALM</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_gt_7.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_ualmgen_7.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_ualm_7.wav" type="audio/wav"></audio></td>
+      </tr>
+   </tbody>
+</table>
 
-| ETTA | Stable Audio Open | MusicGen |
-|------|-------------------|----------|
-| <audio controls src="audio/naive_music_etta_7.wav"></audio> | <audio controls src="audio/naive_music_sao_7.wav"></audio> | <audio controls src="audio/naive_music_musicgen_7.wav"></audio> |
+<table>
+   <thead>
+      <tr>
+         <th style="text-align: center">ETTA</th>
+         <th style="text-align: center">Stable Audio Open</th>
+         <th style="text-align: center">MusicGen</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_etta_7.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_sao_7.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_musicgen_7.wav" type="audio/wav"></audio></td>
+      </tr>
+   </tbody>
+</table>
 
-| MAGNeT | AudioLDM | TangoFLUX |
-|--------|----------|-----------|
-| <audio controls src="audio/naive_music_magnet_7.wav"></audio> | <audio controls src="audio/naive_music_audioldm_7.wav"></audio> | <audio controls src="audio/naive_music_tangoflux_7.wav"></audio> |
+<table>
+   <thead>
+      <tr>
+         <th style="text-align: center">MAGNeT</th>
+         <th style="text-align: center">AudioLDM</th>
+         <th style="text-align: center">TangoFLUX</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_magnet_7.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_audioldm_7.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_tangoflux_7.wav" type="audio/wav"></audio></td>
+      </tr>
+   </tbody>
+</table>
 
 ---
 
 ### Sample 4
 **Description:** A slow paced arty electronic track that features a strange tuned guitar
 
-| Groundtruth | UALM-Gen | UALM |
-|-------------|----------|------|
-| <audio controls src="audio/naive_music_gt_36.wav"></audio> | <audio controls src="audio/naive_music_ualmgen_36.wav"></audio> | <audio controls src="audio/naive_music_ualm_36.wav"></audio> |
+<table>
+   <thead>
+      <tr>
+         <th style="text-align: center">Groundtruth</th>
+         <th style="text-align: center">UALM-Gen</th>
+         <th style="text-align: center">UALM</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_gt_36.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_ualmgen_36.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_ualm_36.wav" type="audio/wav"></audio></td>
+      </tr>
+   </tbody>
+</table>
 
-| ETTA | Stable Audio Open | MusicGen |
-|------|-------------------|----------|
-| <audio controls src="audio/naive_music_etta_36.wav"></audio> | <audio controls src="audio/naive_music_sao_36.wav"></audio> | <audio controls src="audio/naive_music_musicgen_36.wav"></audio> |
+<table>
+   <thead>
+      <tr>
+         <th style="text-align: center">ETTA</th>
+         <th style="text-align: center">Stable Audio Open</th>
+         <th style="text-align: center">MusicGen</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_etta_36.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_sao_36.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_musicgen_36.wav" type="audio/wav"></audio></td>
+      </tr>
+   </tbody>
+</table>
 
-| MAGNeT | AudioLDM | TangoFLUX |
-|--------|----------|-----------|
-| <audio controls src="audio/naive_music_magnet_36.wav"></audio> | <audio controls src="audio/naive_music_audioldm_36.wav"></audio> | <audio controls src="audio/naive_music_tangoflux_36.wav"></audio> |
+<table>
+   <thead>
+      <tr>
+         <th style="text-align: center">MAGNeT</th>
+         <th style="text-align: center">AudioLDM</th>
+         <th style="text-align: center">TangoFLUX</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_magnet_36.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_audioldm_36.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_tangoflux_36.wav" type="audio/wav"></audio></td>
+      </tr>
+   </tbody>
+</table>
 
 ---
 
 ### Sample 5
 **Description:** Contemporary trendy optimistic indie pop, with dirty drums, happy guitar comping and synthesizer solo
 
-| Groundtruth | UALM-Gen | UALM |
-|-------------|----------|------|
-| <audio controls src="audio/naive_music_gt_48.wav"></audio> | <audio controls src="audio/naive_music_ualmgen_48.wav"></audio> | <audio controls src="audio/naive_music_ualm_48.wav"></audio> |
+<table>
+   <thead>
+      <tr>
+         <th style="text-align: center">Groundtruth</th>
+         <th style="text-align: center">UALM-Gen</th>
+         <th style="text-align: center">UALM</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_gt_48.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_ualmgen_48.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_ualm_48.wav" type="audio/wav"></audio></td>
+      </tr>
+   </tbody>
+</table>
 
-| ETTA | Stable Audio Open | MusicGen |
-|------|-------------------|----------|
-| <audio controls src="audio/naive_music_etta_48.wav"></audio> | <audio controls src="audio/naive_music_sao_48.wav"></audio> | <audio controls src="audio/naive_music_musicgen_48.wav"></audio> |
+<table>
+   <thead>
+      <tr>
+         <th style="text-align: center">ETTA</th>
+         <th style="text-align: center">Stable Audio Open</th>
+         <th style="text-align: center">MusicGen</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_etta_48.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_sao_48.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_musicgen_48.wav" type="audio/wav"></audio></td>
+      </tr>
+   </tbody>
+</table>
 
-| MAGNeT | AudioLDM | TangoFLUX |
-|--------|----------|-----------|
-| <audio controls src="audio/naive_music_magnet_48.wav"></audio> | <audio controls src="audio/naive_music_audioldm_48.wav"></audio> | <audio controls src="audio/naive_music_tangoflux_48.wav"></audio> |
+<table>
+   <thead>
+      <tr>
+         <th style="text-align: center">MAGNeT</th>
+         <th style="text-align: center">AudioLDM</th>
+         <th style="text-align: center">TangoFLUX</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_magnet_48.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_audioldm_48.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_music_tangoflux_48.wav" type="audio/wav"></audio></td>
+      </tr>
+   </tbody>
+</table>
 
 ---
 
@@ -104,85 +299,280 @@
 ### Sample 1
 **Description:** A series of rapid gunshots firing alongside footsteps running on concrete as a man groans while a muffled heart beats in the background
 
-| Groundtruth | UALM-Gen | UALM |
-|-------------|----------|------|
-| <audio controls src="audio/naive_audio_gt_9.wav"></audio> | <audio controls src="audio/naive_audio_ualmgen_9.wav"></audio> | <audio controls src="audio/naive_audio_ualm_9.wav"></audio> |
+<table>
+   <thead>
+      <tr>
+         <th style="text-align: center">Groundtruth</th>
+         <th style="text-align: center">UALM-Gen</th>
+         <th style="text-align: center">UALM</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_gt_9.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_ualmgen_9.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_ualm_9.wav" type="audio/wav"></audio></td>
+      </tr>
+   </tbody>
+</table>
 
-| ETTA | Stable Audio Open | AudioGen |
-|------|-------------------|----------|
-| <audio controls src="audio/naive_audio_etta_9.wav"></audio> | <audio controls src="audio/naive_audio_sao_9.wav"></audio> | <audio controls src="audio/naive_audio_musicgen_9.wav"></audio> |
+<table>
+   <thead>
+      <tr>
+         <th style="text-align: center">ETTA</th>
+         <th style="text-align: center">Stable Audio Open</th>
+         <th style="text-align: center">AudioGen</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_etta_9.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_sao_9.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_musicgen_9.wav" type="audio/wav"></audio></td>
+      </tr>
+   </tbody>
+</table>
 
-| MAGNeT | AudioLDM | TangoFLUX |
-|--------|----------|-----------|
-| <audio controls src="audio/naive_audio_magnet_9.wav"></audio> | <audio controls src="audio/naive_audio_audioldm_9.wav"></audio> | <audio controls src="audio/naive_audio_tangoflux_9.wav"></audio> |
+<table>
+   <thead>
+      <tr>
+         <th style="text-align: center">MAGNeT</th>
+         <th style="text-align: center">AudioLDM</th>
+         <th style="text-align: center">TangoFLUX</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_magnet_9.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_audioldm_9.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_tangoflux_9.wav" type="audio/wav"></audio></td>
+      </tr>
+   </tbody>
+</table>
 
 ---
 
 ### Sample 2
 **Description:** A man talking as metal clanks together followed by footsteps on grass as insects buzz in the background
 
-| Groundtruth | UALM-Gen | UALM |
-|-------------|----------|------|
-| <audio controls src="audio/naive_audio_gt_22.wav"></audio> | <audio controls src="audio/naive_audio_ualmgen_22.wav"></audio> | <audio controls src="audio/naive_audio_ualm_22.wav"></audio> |
+<table>
+   <thead>
+      <tr>
+         <th style="text-align: center">Groundtruth</th>
+         <th style="text-align: center">UALM-Gen</th>
+         <th style="text-align: center">UALM</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_gt_22.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_ualmgen_22.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_ualm_22.wav" type="audio/wav"></audio></td>
+      </tr>
+   </tbody>
+</table>
 
-| ETTA | Stable Audio Open | AudioGen |
-|------|-------------------|----------|
-| <audio controls src="audio/naive_audio_etta_22.wav"></audio> | <audio controls src="audio/naive_audio_sao_22.wav"></audio> | <audio controls src="audio/naive_audio_musicgen_22.wav"></audio> |
+<table>
+   <thead>
+      <tr>
+         <th style="text-align: center">ETTA</th>
+         <th style="text-align: center">Stable Audio Open</th>
+         <th style="text-align: center">AudioGen</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_etta_22.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_sao_22.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_musicgen_22.wav" type="audio/wav"></audio></td>
+      </tr>
+   </tbody>
+</table>
 
-| MAGNeT | AudioLDM | TangoFLUX |
-|--------|----------|-----------|
-| <audio controls src="audio/naive_audio_magnet_22.wav"></audio> | <audio controls src="audio/naive_audio_audioldm_22.wav"></audio> | <audio controls src="audio/naive_audio_tangoflux_22.wav"></audio> |
+<table>
+   <thead>
+      <tr>
+         <th style="text-align: center">MAGNeT</th>
+         <th style="text-align: center">AudioLDM</th>
+         <th style="text-align: center">TangoFLUX</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_magnet_22.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_audioldm_22.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_tangoflux_22.wav" type="audio/wav"></audio></td>
+      </tr>
+   </tbody>
+</table>
 
 ---
 
 ### Sample 3
 **Description:** Water lightly splashing as a bird chirps and wind blows into a microphone
 
-| Groundtruth | UALM-Gen | UALM |
-|-------------|----------|------|
-| <audio controls src="audio/naive_audio_gt_24.wav"></audio> | <audio controls src="audio/naive_audio_ualmgen_24.wav"></audio> | <audio controls src="audio/naive_audio_ualm_24.wav"></audio> |
+<table>
+   <thead>
+      <tr>
+         <th style="text-align: center">Groundtruth</th>
+         <th style="text-align: center">UALM-Gen</th>
+         <th style="text-align: center">UALM</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_gt_24.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_ualmgen_24.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_ualm_24.wav" type="audio/wav"></audio></td>
+      </tr>
+   </tbody>
+</table>
 
-| ETTA | Stable Audio Open | AudioGen |
-|------|-------------------|----------|
-| <audio controls src="audio/naive_audio_etta_24.wav"></audio> | <audio controls src="audio/naive_audio_sao_24.wav"></audio> | <audio controls src="audio/naive_audio_musicgen_24.wav"></audio> |
+<table>
+   <thead>
+      <tr>
+         <th style="text-align: center">ETTA</th>
+         <th style="text-align: center">Stable Audio Open</th>
+         <th style="text-align: center">AudioGen</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_etta_24.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_sao_24.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_musicgen_24.wav" type="audio/wav"></audio></td>
+      </tr>
+   </tbody>
+</table>
 
-| MAGNeT | AudioLDM | TangoFLUX |
-|--------|----------|-----------|
-| <audio controls src="audio/naive_audio_magnet_24.wav"></audio> | <audio controls src="audio/naive_audio_audioldm_24.wav"></audio> | <audio controls src="audio/naive_audio_tangoflux_24.wav"></audio> |
+<table>
+   <thead>
+      <tr>
+         <th style="text-align: center">MAGNeT</th>
+         <th style="text-align: center">AudioLDM</th>
+         <th style="text-align: center">TangoFLUX</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_magnet_24.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_audioldm_24.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_tangoflux_24.wav" type="audio/wav"></audio></td>
+      </tr>
+   </tbody>
+</table>
 
 ---
 
 ### Sample 4
 **Description:** An engine running followed by the engine revving and tires screeching
 
-| Groundtruth | UALM-Gen | UALM |
-|-------------|----------|------|
-| <audio controls src="audio/naive_audio_gt_50.wav"></audio> | <audio controls src="audio/naive_audio_ualmgen_50.wav"></audio> | <audio controls src="audio/naive_audio_ualm_50.wav"></audio> |
+<table>
+   <thead>
+      <tr>
+         <th style="text-align: center">Groundtruth</th>
+         <th style="text-align: center">UALM-Gen</th>
+         <th style="text-align: center">UALM</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_gt_50.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_ualmgen_50.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_ualm_50.wav" type="audio/wav"></audio></td>
+      </tr>
+   </tbody>
+</table>
 
-| ETTA | Stable Audio Open | AudioGen |
-|------|-------------------|----------|
-| <audio controls src="audio/naive_audio_etta_50.wav"></audio> | <audio controls src="audio/naive_audio_sao_50.wav"></audio> | <audio controls src="audio/naive_audio_musicgen_50.wav"></audio> |
+<table>
+   <thead>
+      <tr>
+         <th style="text-align: center">ETTA</th>
+         <th style="text-align: center">Stable Audio Open</th>
+         <th style="text-align: center">AudioGen</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_etta_50.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_sao_50.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_musicgen_50.wav" type="audio/wav"></audio></td>
+      </tr>
+   </tbody>
+</table>
 
-| MAGNeT | AudioLDM | TangoFLUX |
-|--------|----------|-----------|
-| <audio controls src="audio/naive_audio_magnet_50.wav"></audio> | <audio controls src="audio/naive_audio_audioldm_50.wav"></audio> | <audio controls src="audio/naive_audio_tangoflux_50.wav"></audio> |
+<table>
+   <thead>
+      <tr>
+         <th style="text-align: center">MAGNeT</th>
+         <th style="text-align: center">AudioLDM</th>
+         <th style="text-align: center">TangoFLUX</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_magnet_50.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_audioldm_50.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_tangoflux_50.wav" type="audio/wav"></audio></td>
+      </tr>
+   </tbody>
+</table>
 
 ---
 
 ### Sample 5
 **Description:** Vibrations from a sewing machine followed by clicks and a man speaking
 
-| Groundtruth | UALM-Gen | UALM |
-|-------------|----------|------|
-| <audio controls src="audio/naive_audio_gt_39.wav"></audio> | <audio controls src="audio/naive_audio_ualmgen_39.wav"></audio> | <audio controls src="audio/naive_audio_ualm_39.wav"></audio> |
+<table>
+   <thead>
+      <tr>
+         <th style="text-align: center">Groundtruth</th>
+         <th style="text-align: center">UALM-Gen</th>
+         <th style="text-align: center">UALM</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_gt_39.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_ualmgen_39.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_ualm_39.wav" type="audio/wav"></audio></td>
+      </tr>
+   </tbody>
+</table>
 
-| ETTA | Stable Audio Open | AudioGen |
-|------|-------------------|----------|
-| <audio controls src="audio/naive_audio_etta_39.wav"></audio> | <audio controls src="audio/naive_audio_sao_39.wav"></audio> | <audio controls src="audio/naive_audio_musicgen_39.wav"></audio> |
+<table>
+   <thead>
+      <tr>
+         <th style="text-align: center">ETTA</th>
+         <th style="text-align: center">Stable Audio Open</th>
+         <th style="text-align: center">AudioGen</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_etta_39.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_sao_39.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_musicgen_39.wav" type="audio/wav"></audio></td>
+      </tr>
+   </tbody>
+</table>
 
-| MAGNeT | AudioLDM | TangoFLUX |
-|--------|----------|-----------|
-| <audio controls src="audio/naive_audio_magnet_39.wav"></audio> | <audio controls src="audio/naive_audio_audioldm_39.wav"></audio> | <audio controls src="audio/naive_audio_tangoflux_39.wav"></audio> |
+<table>
+   <thead>
+      <tr>
+         <th style="text-align: center">MAGNeT</th>
+         <th style="text-align: center">AudioLDM</th>
+         <th style="text-align: center">TangoFLUX</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_magnet_39.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_audioldm_39.wav" type="audio/wav"></audio></td>
+         <td style="text-align: center"><audio controls preload="none" style="width: 150px;"><source src="audio/naive_audio_tangoflux_39.wav" type="audio/wav"></audio></td>
+      </tr>
+   </tbody>
+</table>
 
 ---
 
@@ -222,7 +612,7 @@
 
 **Generated Audio:**
 
-<audio controls src="audio/imagination_1.wav"></audio>
+<audio controls preload="none"><source src="audio/imagination_1.wav" type="audio/wav"></audio>
 
 ---
 
@@ -260,7 +650,7 @@
 
 **Generated Audio:**
 
-<audio controls src="audio/imagination_2.wav"></audio>
+<audio controls preload="none"><source src="audio/imagination_2.wav" type="audio/wav"></audio>
 
 ---
 
@@ -298,7 +688,7 @@
 
 **Generated Audio:**
 
-<audio controls src="audio/imagination_3.wav"></audio>
+<audio controls preload="none"><source src="audio/imagination_3.wav" type="audio/wav"></audio>
 
 ---
 
@@ -336,7 +726,7 @@
 
 **Generated Audio:**
 
-<audio controls src="audio/imagination_4.wav"></audio>
+<audio controls preload="none"><source src="audio/imagination_4.wav" type="audio/wav"></audio>
 
 ---
 
@@ -371,7 +761,7 @@
 
 **Generated Audio:**
 
-<audio controls src="audio/imagination_5.wav"></audio>
+<audio controls preload="none"><source src="audio/imagination_5.wav" type="audio/wav"></audio>
 
 ---
 
@@ -406,7 +796,7 @@
 
 **Generated Audio:**
 
-<audio controls src="audio/imagination_6.wav"></audio>
+<audio controls preload="none"><source src="audio/imagination_6.wav" type="audio/wav"></audio>
 
 ---
 
@@ -441,7 +831,7 @@
 
 **Generated Audio:**
 
-<audio controls src="audio/imagination_7.wav"></audio>
+<audio controls preload="none"><source src="audio/imagination_7.wav" type="audio/wav"></audio>
 
 ---
 
@@ -479,7 +869,7 @@
 
 **Generated Audio:**
 
-<audio controls src="audio/imagination_8.wav"></audio>
+<audio controls preload="none"><source src="audio/imagination_8.wav" type="audio/wav"></audio>
 
 ---
 
@@ -514,7 +904,7 @@
 
 **Generated Audio:**
 
-<audio controls src="audio/imagination_9.wav"></audio>
+<audio controls preload="none"><source src="audio/imagination_9.wav" type="audio/wav"></audio>
 
 ---
 
@@ -549,7 +939,7 @@
 
 **Generated Audio:**
 
-<audio controls src="audio/imagination_10.wav"></audio>
+<audio controls preload="none"><source src="audio/imagination_10.wav" type="audio/wav"></audio>
 
 ---
 
@@ -607,7 +997,7 @@
 
 **Generated Audio:**
 
-<audio controls src="audio/dialogue_1.wav"></audio>
+<audio controls preload="none"><source src="audio/dialogue_1.wav" type="audio/wav"></audio>
 
 ---
 
@@ -662,7 +1052,7 @@
 
 **Generated Audio:**
 
-<audio controls src="audio/dialogue_2.wav"></audio>
+<audio controls preload="none"><source src="audio/dialogue_2.wav" type="audio/wav"></audio>
 
 ---
 
@@ -718,7 +1108,7 @@
 
 **Generated Audio:**
 
-<audio controls src="audio/dialogue_3.wav"></audio>
+<audio controls preload="none"><source src="audio/dialogue_3.wav" type="audio/wav"></audio>
 
 ---
 
@@ -776,7 +1166,7 @@
 
 **Generated Audio:**
 
-<audio controls src="audio/dialogue_4.wav"></audio>
+<audio controls preload="none"><source src="audio/dialogue_4.wav" type="audio/wav"></audio>
 
 ---
 
@@ -831,7 +1221,7 @@
 
 **Generated Audio:**
 
-<audio controls src="audio/dialogue_5.wav"></audio>
+<audio controls preload="none"><source src="audio/dialogue_5.wav" type="audio/wav"></audio>
 
 ---
 
@@ -886,7 +1276,7 @@
 
 **Generated Audio:**
 
-<audio controls src="audio/dialogue_6.wav"></audio>
+<audio controls preload="none"><source src="audio/dialogue_6.wav" type="audio/wav"></audio>
 
 ---
 
@@ -929,7 +1319,7 @@
 
 **Generated Audio:**
 
-<audio controls src="audio/dialogue_7.wav"></audio>
+<audio controls preload="none"><source src="audio/dialogue_7.wav" type="audio/wav"></audio>
 
 ---
 
@@ -985,7 +1375,7 @@
 
 **Generated Audio:**
 
-<audio controls src="audio/dialogue_8.wav"></audio>
+<audio controls preload="none"><source src="audio/dialogue_8.wav" type="audio/wav"></audio>
 
 ---
 
@@ -1040,7 +1430,7 @@
 
 **Generated Audio:**
 
-<audio controls src="audio/dialogue_9.wav"></audio>
+<audio controls preload="none"><source src="audio/dialogue_9.wav" type="audio/wav"></audio>
 
 ---
 
@@ -1096,7 +1486,7 @@
 
 **Generated Audio:**
 
-<audio controls src="audio/dialogue_10.wav"></audio>
+<audio controls preload="none"><source src="audio/dialogue_10.wav" type="audio/wav"></audio>
 
 ---
 
@@ -1129,7 +1519,7 @@
 
 **Initial Generated Audio:**
 
-<audio controls src="audio/self_reflection_1_intermediate.wav"></audio>
+<audio controls preload="none"><source src="audio/self_reflection_1_intermediate.wav" type="audio/wav"></audio>
 
 <div style="background-color: #fff4e6; border-left: 4px solid #ff9800; padding: 15px; margin: 10px 0;">
 
@@ -1150,7 +1540,7 @@
 
 **Final Refined Audio:**
 
-<audio controls src="audio/self_reflection_1.wav"></audio>
+<audio controls preload="none"><source src="audio/self_reflection_1.wav" type="audio/wav"></audio>
 
 ---
 
@@ -1180,7 +1570,7 @@
 
 **Initial Generated Audio:**
 
-<audio controls src="audio/self_reflection_2_intermediate.wav"></audio>
+<audio controls preload="none"><source src="audio/self_reflection_2_intermediate.wav" type="audio/wav"></audio>
 
 <div style="background-color: #fff4e6; border-left: 4px solid #ff9800; padding: 15px; margin: 10px 0;">
 
@@ -1200,7 +1590,7 @@
 
 **Final Refined Audio:**
 
-<audio controls src="audio/self_reflection_2.wav"></audio>
+<audio controls preload="none"><source src="audio/self_reflection_2.wav" type="audio/wav"></audio>
 
 ---
 
@@ -1230,7 +1620,7 @@
 
 **Initial Generated Audio:**
 
-<audio controls src="audio/self_reflection_3_intermediate.wav"></audio>
+<audio controls preload="none"><source src="audio/self_reflection_3_intermediate.wav" type="audio/wav"></audio>
 
 <div style="background-color: #fff4e6; border-left: 4px solid #ff9800; padding: 15px; margin: 10px 0;">
 
@@ -1250,7 +1640,7 @@
 
 **Final Refined Audio:**
 
-<audio controls src="audio/self_reflection_3.wav"></audio>
+<audio controls preload="none"><source src="audio/self_reflection_3.wav" type="audio/wav"></audio>
 
 ---
 
@@ -1281,7 +1671,7 @@
 
 **Initial Generated Audio:**
 
-<audio controls src="audio/self_reflection_4_intermediate.wav"></audio>
+<audio controls preload="none"><source src="audio/self_reflection_4_intermediate.wav" type="audio/wav"></audio>
 
 <div style="background-color: #fff4e6; border-left: 4px solid #ff9800; padding: 15px; margin: 10px 0;">
 
@@ -1302,7 +1692,7 @@
 
 **Final Refined Audio:**
 
-<audio controls src="audio/self_reflection_4.wav"></audio>
+<audio controls preload="none"><source src="audio/self_reflection_4.wav" type="audio/wav"></audio>
 
 ---
 
@@ -1333,7 +1723,7 @@
 
 **Initial Generated Audio:**
 
-<audio controls src="audio/self_reflection_5_intermediate.wav"></audio>
+<audio controls preload="none"><source src="audio/self_reflection_5_intermediate.wav" type="audio/wav"></audio>
 
 <div style="background-color: #fff4e6; border-left: 4px solid #ff9800; padding: 15px; margin: 10px 0;">
 
@@ -1354,7 +1744,7 @@
 
 **Final Refined Audio:**
 
-<audio controls src="audio/self_reflection_5.wav"></audio>
+<audio controls preload="none"><source src="audio/self_reflection_5.wav" type="audio/wav"></audio>
 
 ---
 
@@ -1367,7 +1757,7 @@ Demonstrating control over the number of sound sources and their spatial distanc
 | Multiple Sources | Single Source | Distant Source |
 |-----------------|---------------|----------------|
 | "Many dogs bark" | "A dog barks" | "A dog barks in the far distance" |
-| <audio controls src="audio/demo_1.wav"></audio> | <audio controls src="audio/demo_2.wav"></audio> | <audio controls src="audio/demo_3.wav"></audio> |
+| <audio controls preload="none"><source src="audio/demo_1.wav" type="audio/wav"></audio> | <audio controls preload="none"><source src="audio/demo_2.wav" type="audio/wav"></audio> | <audio controls preload="none"><source src="audio/demo_3.wav" type="audio/wav"></audio> |
 
 ---
 
@@ -1378,7 +1768,7 @@ Demonstrating control over the temporal sequence of different sound events.
 | Applause First | Water First, Speech Later |
 |----------------|---------------------------|
 | "Applause and a male singing voice. Applause is heard earlier" | "Water sound and female speech. Speech is heard later" |
-| <audio controls src="audio/demo_4.wav"></audio> | <audio controls src="audio/demo_5.wav"></audio> |
+| <audio controls preload="none"><source src="audio/demo_4.wav" type="audio/wav"></audio> | <audio controls preload="none"><source src="audio/demo_5.wav" type="audio/wav"></audio> |
 
 ---
 
@@ -1389,7 +1779,7 @@ Demonstrating control over the recording quality and fidelity of the generated a
 | High-Quality Recording | Low-Quality Recording |
 |------------------------|----------------------|
 | "High-quality female singing voice" | "Female singing voice from a bad recording device" |
-| <audio controls src="audio/demo_6.wav"></audio> | <audio controls src="audio/demo_7.wav"></audio> |
+| <audio controls preload="none"><source src="audio/demo_6.wav" type="audio/wav"></audio> | <audio controls preload="none"><source src="audio/demo_7.wav" type="audio/wav"></audio> |
 
 ---
 
@@ -1399,7 +1789,7 @@ Demonstrating control over the recording quality and fidelity of the generated a
 
 **Audio Input:**
 
-<audio controls src="audio/mmar_1.wav"></audio>
+<audio controls preload="none"><source src="audio/mmar_1.wav" type="audio/wav"></audio>
 
 <div style="background-color: #e6f2ff; border-left: 4px solid #0066cc; padding: 15px; margin: 10px 0;">
 
@@ -1419,7 +1809,7 @@ Demonstrating control over the recording quality and fidelity of the generated a
 
 **Audio Input:**
 
-<audio controls src="audio/mmar_2.wav"></audio>
+<audio controls preload="none"><source src="audio/mmar_2.wav" type="audio/wav"></audio>
 
 <div style="background-color: #e6f2ff; border-left: 4px solid #0066cc; padding: 15px; margin: 10px 0;">
 
@@ -1439,7 +1829,7 @@ Demonstrating control over the recording quality and fidelity of the generated a
 
 **Audio Input:**
 
-<audio controls src="audio/mmar_3.wav"></audio>
+<audio controls preload="none"><source src="audio/mmar_3.wav" type="audio/wav"></audio>
 
 <div style="background-color: #e6f2ff; border-left: 4px solid #0066cc; padding: 15px; margin: 10px 0;">
 
@@ -1459,7 +1849,7 @@ Demonstrating control over the recording quality and fidelity of the generated a
 
 **Audio Input:**
 
-<audio controls src="audio/mmar_4.wav"></audio>
+<audio controls preload="none"><source src="audio/mmar_4.wav" type="audio/wav"></audio>
 
 <div style="background-color: #e6f2ff; border-left: 4px solid #0066cc; padding: 15px; margin: 10px 0;">
 
@@ -1479,7 +1869,7 @@ Demonstrating control over the recording quality and fidelity of the generated a
 
 **Audio Input:**
 
-<audio controls src="audio/mmar_5.wav"></audio>
+<audio controls preload="none"><source src="audio/mmar_5.wav" type="audio/wav"></audio>
 
 <div style="background-color: #e6f2ff; border-left: 4px solid #0066cc; padding: 15px; margin: 10px 0;">
 
