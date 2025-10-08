@@ -730,38 +730,41 @@
 
 ---
 
-### Example 5: Parade Music (Variant)
+### Example 5: Futuristic Cityscape
 
 <div style="background-color: #e6f2ff; border-left: 4px solid #0066cc; padding: 15px; margin: 10px 0;">
 
-**<span style="color: #0066cc;">User:</span>** I need a piece of music for a parade scene. It should be high-energy and celebratory, something that really captures the excitement of a street performance.
+**<span style="color: #0066cc;">User:</span>** I'm envisioning a futuristic cityscape scene with vibrant nightlife. I need an audio track that captures the energy and artificiality of the environment, something you might hear in a trendy club or a cyberpunk advertisement.
 
 </div>
 
 <div style="background-color: #e6ffe6; border-left: 4px solid #009933; padding: 15px; margin: 10px 0;">
 
-**<span style="color: #009933;">Assistant:</span>** Okay, to create that high-energy, celebratory parade music, I will structure the audio as follows:
+**<span style="color: #009933;">Assistant:</span>** Okay, I will create an audio track that evokes a vibrant and artificial atmosphere, similar to a futuristic cityscape nightlife scene. The audio will be structured as follows:
 
-**Brass Band Music:** The audio will begin with the sound of a lively brass band playing an upbeat, rhythmic melody. The music will feature prominent trumpets and trombones, creating a full and energetic sound.
+**Music:** There will be continuous, upbeat electronic music playing throughout. This will be a high-energy track with a fast tempo, utilizing synthesizers and a driving beat to create a sense of forward momentum and excitement.
 
-**Percussion:** Shortly after the brass band music begins, I will introduce the sound of percussion. This will consist of a steady, driving beat, likely from a drum kit, providing a strong rhythmic foundation for the music. The percussion will continue throughout the piece, accompanying the brass band.
+**Female Singing:** A clear, medium-pitched female voice will be singing continuously in an energetic style, fitting seamlessly with the upbeat music.
+
+**Vocal Effects:** Occasionally, the female singing will be processed with robotic or autotuned effects to create a distinct and artificial sound, highlighting the futuristic nature of the scene.
 
 </div>
 
 <div style="background-color: #f5f5f5; border-left: 4px solid #666666; padding: 15px; margin: 10px 0;">
 
 **Rich caption:**
-- **Keywords:** Brass band music, Percussion
-- **Layout:** The audio will start with the sound of a brass band playing a lively tune. Percussion will join in shortly after, accompanying the brass band throughout.
+- **Keywords:** Music, Female singing, Vocal effects
+- **Layout:** The audio will feature continuous, upbeat electronic music. A female voice will be singing throughout, with some vocal effects applied to her voice.
 - **Description:**
-  - **Brass band music:** The sound of a lively brass band playing an upbeat, rhythmic melody. The music will feature prominent trumpets and trombones, creating a full and energetic sound.
-  - **Percussion:** The sound of percussion, likely a drum kit, providing a steady, driving beat that supports the brass band music.
+  - **Music:** A continuous, high-energy electronic music track with a fast tempo, featuring synthesizers and a driving beat.
+  - **Female singing:** A clear, medium-pitched female voice singing in an energetic style, fitting the upbeat music.
+  - **Vocal effects:** The female singing will occasionally have a robotic or autotuned effect applied, making it sound processed and distinct.
 
 </div>
 
 **Generated Audio:**
 
-<audio controls preload="none"><source src="audio/imagination_5.wav" type="audio/wav"></audio>
+<audio controls preload="none"><source src="audio/imagination_1.wav" type="audio/wav"></audio>
 
 ---
 
